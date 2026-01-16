@@ -1,0 +1,151 @@
+site_name: VCM SCANNER HELP
+site_description: "" #
+#site_url: https://www.hptuners.com/documentation/files/VCM-Scanner/Content/vcm_scanner/home.htm
+site_url: ""
+site_author: Adrian Avelar
+use_directory_urls: false
+plugins:
+site_dir: H:\Documentation\Help Files\MkDocs Help Systems\VCM Scanner
+
+extra_css:
+  - css/extra.css
+  
+theme:
+  name: material
+  custom_dir: docs/overrides
+  logo: images/HPT_EMBLEM_whtblu.png
+  favicon: images/HPT_EMBLEM_whtblu.png
+
+  features:
+    - navigation.prune
+    - navigation.expand
+    - content.code.copy
+    - content.image.viewer
+    - search.highlight
+    - header.social
+  
+  palette:
+    - scheme: default
+      primary: black
+      accent: light blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: black
+      accent: light blue
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+extra:
+  copyright: "© 2026 HPTuners. All rights reserved."
+  social:
+    - icon: fontawesome/brands/facebook
+      link: https://www.facebook.com/HPTuners/
+      name: Facebook
+
+    - icon: fontawesome/brands/instagram
+      link: https://www.instagram.com/HPTuners/
+      name: Instagram
+
+    - icon: fontawesome/brands/youtube
+      link: https://www.youtube.com/user/HPTuners
+      name: YouTube
+
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/company/hptuners
+      name: LinkedIn
+
+    - icon: fontawesome/brands/x-twitter
+      link: https://x.com/HPTuners
+      name: X (Twitter)
+    - icon: material/file-pdf-box
+      link: https://files.hptuners.com/help/VCMScannerUserGuide.pdf
+      name: Download VCM Scanner User Guide (PDF)
+
+extra_javascript:
+  - https://unpkg.com/medium-zoom/dist/medium-zoom.min.js
+  - javascripts/zoom.js
+
+markdown_extensions:
+  - attr_list
+  - toc:
+      permalink: "🔗"
+      permalink_title: Share Link
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+
+nav:
+  - Home: index.md
+  - "Introduction": 
+      - "Introduction": Introduction.md
+      - "System Requirements": System Requirements.md
+      - "Getting Started": Getting Started.md
+      - "Scanning Architecture": Scanning Architecture.md
+      - "File Architecture": File Architecture.md
+  - Channels:
+      - "Channels": Channels.md
+      - "Adding a channel": Adding a channel.md
+      - "Transforming a Channel": Transforming a Channel.md
+      - "Connecting an External Sensor to an MPVI Pro": Connecting an External Sensor to an MPVI Pro.md
+      - "Pro Link & Pro Link+": Pro Link & Pro Link+.md
+      - "Serial Port": Serial Port.md
+  - Vehicle Profiles:
+      - "Vehicle Profiles": Vehicle Profiles.md
+      - "Creating a Vehicle Profile": Creating a Vehicle Profile.md
+      - "Manually Entering an OS ID or VIN": Manually Entering an OS ID or VIN.md
+      - "Selecting a Stored Vehicle Profile": Selecting a Stored Vehicle Profile.md
+      - "Saving a Vehicle Profile to File": Saving a Vehicle Profile to File.md
+      - "Importing a Vehicle Profile from a Data Log": Importing a Vehicle Profile from a Data Log.md
+  - Standalone Data Logging:
+      - "Standalone Data Logging": Standalone Data Logging.md
+      - "MPVI Pro Standalone Data Logging": MPVI Pro Standalone Data Logging.md
+      - "MPVI2, 2+, 3, and 4 Standalone Data Logging": MPVI2, 2+, 3, and 4 Standalone Data Logging.md
+  - Layouts:
+      - "Layouts": Layouts.md
+      - "Arranging Layouts": Arranging Layouts.md
+      - "Gauge Panel": Gauge Panel.md
+      - "Gauge Display Layout Editor": Gauge Display Layout Editor.md
+      - "Gauge Display Properties Editor": Gauge Display Properties Editor.md
+      - "Gauge Parameters": Gauge Parameters.md
+      - "Graph Panel": Graph Panel.md
+      - "Graph Panel Tables": Graph Panel Tables.md
+      - "Graph Panel Histograms": Graph Panel Histograms.md
+      - "Graph Display Layout Editor": Graph Display Layout Editor.md
+      - "Graph Display Properties Editor": Graph Display Properties Editor.md
+      - "Graph Parameters": Graph Parameters.md
+      - "Expression Filtering": Expression Filtering.md
+      - "Chart vs. Time Panel": Chart vs. Time Panel.md
+      - "Chart Display Properties Editor": Chart Display Properties Editor.md
+      - "Chart Display Layout Editor": Chart Display Layout Editor.md
+      - "Chart Parameters": Chart Parameters.md
+      - "Drive Cycle Panel": Drive Cycle Panel.md
+      - "Selecting a Parameter": Selecting a Parameter.md
+  - Math Parameters:
+      - "Math Parameters": Math Parameters.md
+      - "Expression Variables": Expression Variables.md
+      - "Quantities & Units": Quantities & Units.md
+      - "Supported Math Operations and Functions": Supported Math Operations and Functions.md
+      - "Viewing Math Parameter Variable Breakdown": Viewing Math Parameter Variable Breakdown.md
+      - "Sharing User Defined Math Parameters": Sharing User Defined Math Parameters.md
+  - Real Time Tuning:
+      - "Real Time Tuning": Real Time Tuning.md
+      - "Operating System Enhancements With RTT": Operating System Enhancements With RTT.md
+      - "Applying a Custom OS With RTT": Applying a Custom OS With RTT.md
+      - "Selecting The RTT Mode": Selecting The RTT Mode.md
+      - "The Real Time Tuning Window": The Real Time Tuning Window.md
+      - "RTT Idle Tuning Example": RTT Idle Tuning Example.md
+      - "RTT VE Tuning Example": RTT VE Tuning Example.md
+  - Controls and Special Functions:
+      - "Controls and Special Functions": Controls and Special Functions.md
+      - "Crank Relearn": Crank Relearn.md
+      - "Trans Clean": Trans Clean.md
+      - "Trans Fast Learn": Trans Fast Learn.md
+  - FAQs:
+      - "FAQs": FAQs.md
+  - Contacting Customer Support:
+      - "Contacting Customer Support": Contacting Customer Support.md
+      - "How to Generate a VCM Suite Infolog": How to Generate a VCM Suite Infolog.md
+      - "Locating the Debug.dat and License.dat Files": Locating the Debug.dat and License.dat Files .md

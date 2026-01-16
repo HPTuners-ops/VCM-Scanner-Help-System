@@ -1,0 +1,168 @@
+/* -------------------------------------------
+   Global text spacing
+-------------------------------------------- */
+p {
+  margin-bottom: 1.5em;
+}
+
+.md-typeset ol > li {
+  margin-bottom: 1.5em;
+}
+
+/* -------------------------------------------
+   Tables – center first column
+-------------------------------------------- */
+.md-typeset table td:first-child,
+.md-typeset table th:first-child {
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* -------------------------------------------
+   Floating PDF button
+-------------------------------------------- */
+.pdf-float {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 100px;
+  height: 100px;
+  background: #f44336;
+  color: white;
+  border-radius: 50%;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pdf-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+.pdf-float svg {
+  width: 60px;
+  height: 60px;
+  fill: white;
+}
+
+/* -------------------------------------------
+   Floating "Return to Top" button
+-------------------------------------------- */
+.top-button {
+  position: fixed;
+  bottom: 4rem;
+  right: 2rem;
+  width: 50px;
+  height: 50px;
+  background: #0078d4;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 50px;
+  font-size: 1.5rem;
+  text-decoration: none;
+  z-index: 1000;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.3s ease;
+  opacity: 0.7;
+}
+
+.top-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.35);
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .top-button {
+    bottom: 3rem;
+    right: 1.5rem;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    font-size: 1.2rem;
+  }
+  .pdf-float {
+    width: 80px;
+    height: 80px;
+    bottom: 1.5rem;
+    right: 1.5rem;
+  }
+  .pdf-float svg {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+/* -------------------------------------------
+   Smooth scroll for anchor links
+-------------------------------------------- */
+html {
+  scroll-behavior: smooth;
+}
+
+/* -------------------------------------------
+   Footer fixes
+-------------------------------------------- */
+
+/* Hide the Material brand */
+.md-footer__brand {
+  display: none !important;
+}
+
+/* Hide "Made with Material for MkDocs" */
+.md-copyright {
+  display: none !important;
+}
+
+/* Make footer span full width */
+.md-footer-meta__inner {
+  max-width: none;
+  display: flex;
+  align-items: center;
+}
+
+/* Dark mode for copyright */
+[data-md-color-scheme="slate"] .md-footer-meta__inner::before {
+  color: rgb(255, 255, 255);
+}
+
+/* Push social icons (PDF) all the way right */
+.md-footer__social {
+  margin-left: auto;
+  padding-right: 1.5rem; /* controls distance from screen edge */
+}
+
+/* PDF icon sizing + hover */
+.md-footer .md-social__link[title*="PDF"] svg {
+  width: 2.6rem;
+  height: 2.6rem;
+  transition: transform 0.2s ease;
+}
+
+.md-footer .md-social__link[title*="PDF"]:hover svg {
+  transform: scale(1.15);
+}
+
+/* Insert custom copyright with PNG logo */
+.md-footer-meta__inner::before {
+  content: "© HP Tuners 2026 | ISO 9001 : 2015 Certified Company";
+  display: flex;
+  align-items: center;
+
+  padding-left: 36px; /* space for logo */
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.6;
+
+  background-image: url("/images/HPT_EMBLEM_whtblu.png");
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: 22px 22px;
+
+  color: rgb(255, 255, 255);
+}
